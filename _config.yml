@@ -1,6 +1,6 @@
-title: Researcher
-url: "https://ankitsultana.com"
-baseurl: "/researcher"
+title: Nkundineza David
+url: "#"
+baseurl: "/#"
 
 markdown: kramdown
 #ins_logo: "./bits-logo.png"
@@ -8,8 +8,11 @@ markdown: kramdown
 tracking_id: #
 
 footer: yes
+footer_email: "devidbinfan@gmail.com"
+footer_scholar_url: "https://www.semanticscholar.org/author/David-Nkundineza/2390358031"
+footer_linkedin_url: "https://www.linkedin.com/in/nkundineza-david-a09aa8207"
 footer_url: "https://github.com/ankitsultana"
-footer_text: "Page design by Ankit Sultana"
+footer_text: "template here"
 
 sass:
     style: compressed
@@ -17,7 +20,7 @@ sass:
 
 nav:
  - name: "About"
-   link: "/researcher/"
+   link: "/#/"
  - name: "Resume"
    link: "resume.pdf"
  - name: "Contact"

@@ -6,20 +6,33 @@ layout: default
 
 <img class="profile-picture" src="sherlock.jpg">
 
-Hi! I am a junior year student of B.E. Computer Science at Birla Institute of Technology and Science, Pilani.
+Hi! I am primarily HCI researcher in the SUPERgroup Lab at the University of Chicago from 2025. Prior to that, I have been a research associate at Carnegie Mellon University Africa. Currently seeking a PhD position in the areas of HCI, Usable Privacy and Security.
 
-This is a jekyll based resume template. You can find the full source code on [GitHub](https://github.com/bk2dcradle/researcher)
+ <!-- [GitHub](https://github.com/bk2dcradle/researcher) -->
 
-## Research Interest
+## Research Interests
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam finibus ipsum ac erat aliquam dapibus. Vestibulum vehicula placerat ex, a consectetur odio pharetra quis. Mauris id urna ante. Fusce pharetra diam ac nisi aliquet, vel egestas ex iaculis. Pellentesque laoreet cursus tellus sed pellentesque. Praesent a rhoncus elit. Nunc ipsum nisl, consequat sit amet pretium quis, gravida id ipsum.
+My research interests are in the intersection of Human computer interaction, usable privacy and security. I investigate end users workarounds in the interactive systems, and the privacy and implications of those workarounds (Practices). 
+
+## Awards
+1. Distinguished Paper Award [USENIX, 2026]
+2. Principal Rolls of Honors [University of Rwanda, 2023]
+
+## Invited Talks & Workshops
+
+1. CMU, Privacy Policy, law and Tech, Guest Lecture: "Privacy beyond the Interface", 2026
+2. University of Rwanda and CMU-Africa Symposium, Presentation, "User Experience in e-government services in Rwanda", 2025
+2. HCI across borders (HCIxB), Organizer, "HCIxB and Aspirations", 2024
+
+
+
 
 ## Publications
 
-1. F.Bar, J.Doe: Effects of having a placeholder of a name
-2. S.Holmes, J.Watson: Consequences of living with a sociopath in London
+1. Oluwole A. Adewusi, Assane Gueye, Wallace S. Msagusa, Jema David Ndibwile, <u>David Nkundineza</u>, Okemawo Obadofin, Wilson Rutaremara, and Blase Ur. [Security and Privacy Considerations for Confirming Payments in Rwandan Mobile Money Systems](https://www.usenix.org/conference/usenixsecurity26/presentation/adewusi). USENIX Security '26.
+2. Timothy X. Brown and <u>David Nkundineza</u>. [Evaluating User Experience of Government and E-Government Services: A technology-neutral ecosystem lens](https://doi.org/10.1145/3757232.3757264). AfriCHI 2025.
 
-## Typography
+<!-- ## Typography
 
 This is a [link](http://google.com). Something *italics* and something **bold**.
 
@@ -37,9 +50,9 @@ Here is a horizontal rule
 
 Here is a blockquote
 
-> To a great mind, nothing is little
+> To a great mind, nothing is little -->
 
 ## References
 
-* Foo Bar: Head of Department, Placeholder Names, Lorem
-* John Doe: Associate Professor, Department of Computer Science, Ipsum
+* Prof. Tim X Brown: Director, Carnegie Mellon University Africa
+* Prof. Blase Ur: Associate Professor, The University of Chicago
