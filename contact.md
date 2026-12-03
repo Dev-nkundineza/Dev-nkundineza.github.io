@@ -3,24 +3,24 @@ layout: default
 is_contact: true
 ---
 
-* Email: [foo@xyz.com](mailto:foo@xyz.com)
+* Email-1: [devidbinfan@gmail.com](mailto:devidbinfan@gmail.com)
+* Email-1: [nkundinezadavid0@gmail.com](mailto:nkundinezadavid0@gmail.com)
 
-* Phone: [+91-123123](tel:+91-123123)
+
+<!-- * Phone: [+91-123123](tel:+91-123123) -->
 
 ---
 
 ## Mailing Address
 
-> 221B, Baker Street
+> Kigali
 >
-> London
->
-> United Kingdom
+> Rwanda
 
 ---
 
-## Social
+<!-- ## Social
 
 1. [Facebook](#)
 2. [Twitter](#)
-3. [Google+](#)
+3. [Google+](#) -->
