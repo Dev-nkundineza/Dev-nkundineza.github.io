@@ -1,6 +1,6 @@
 title: Nkundineza David
 url: "https://dev-nkundineza.github.io"
-baseurl: "/researcher"
+baseurl: ""
 
 markdown: kramdown
 #ins_logo: "./bits-logo.png"
