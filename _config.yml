@@ -18,10 +18,16 @@ sass:
     style: compressed
     sass_dir: _sass
 
+# Temporarily keep the unfinished Projects page out of the generated site.
+exclude:
+ - projects.md
+
 nav:
  - name: "About"
-   link: ""
+   link: "/"
+ # - name: "Projects"
+ #   link: "/projects/"
  - name: "Resume"
-   link: "resume.pdf"
+   link: "/resume.pdf"
  - name: "Contact"
-   link: "contact"
+   link: "/contact/"

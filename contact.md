@@ -1,10 +1,11 @@
 ---
 layout: default
 is_contact: true
+permalink: /contact/
 ---
 
 * Email-1: [devidbinfan@gmail.com](mailto:devidbinfan@gmail.com)
-* Email-1: [nkundinezadavid0@gmail.com](mailto:nkundinezadavid0@gmail.com)
+* Email-2: [nkundinezadavid0@gmail.com](mailto:nkundinezadavid0@gmail.com)
 
 
 <!-- * Phone: [+91-123123](tel:+91-123123) -->

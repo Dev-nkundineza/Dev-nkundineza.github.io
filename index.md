@@ -4,25 +4,25 @@ layout: default
 
 ## About Me
 
-<img class="profile-picture" src="sherlock.jpg">
+<img class="profile-picture" src="profile.jpg">
 
-Hi! I am primarily HCI researcher in the SUPERgroup Lab at the University of Chicago from 2025. Prior to that, I have been a research associate at Carnegie Mellon University Africa. Currently seeking a PhD position in the areas of HCI, Usable Privacy and Security.
+Hi! I am primarily a **HCI** researcher in the SUPERgroup Lab at the University of Chicago since may 2025. Prior to that, I have been a research associate at Carnegie Mellon University Africa. Currently seeking a PhD position in the areas of **HCI, Usable Privacy and Security**.
 
  <!-- [GitHub](https://github.com/bk2dcradle/researcher) -->
 
 ## Research Interests
 
-My research interests are in the intersection of Human computer interaction, usable privacy and security. I investigate end users workarounds in the interactive systems, and the privacy and implications of those workarounds (Practices). 
+My research interests are in the intersection of Human computer interaction, usable privacy and security. I investigate end users workarounds in the interactive systems, and the privacy and security implications of those workarounds (Practices). My recent research has focused on User Experience in e-government services and Privacy and Security in Mobile Money (MoMo) system.
 
 ## Awards
-1. Distinguished Paper Award [USENIX, 2026]
-2. Principal Rolls of Honors [University of Rwanda, 2023]
+1. Distinguished Paper Award [**USENIX**, 2026]
+2. Principal Rolls of Honors [**University of Rwanda**, 2023]
 
 ## Invited Talks & Workshops
 
 1. CMU, Privacy Policy, law and Tech, Guest Lecture: "Privacy beyond the Interface", 2026
-2. University of Rwanda and CMU-Africa Symposium, Presentation, "User Experience in e-government services in Rwanda", 2025
-2. HCI across borders (HCIxB), Organizer, "HCIxB and Aspirations", 2024
+2. University of Rwanda and CMU-Africa Symposium, Talk, "User Experience in e-government services in Rwanda", 2025
+2. HCI across borders (HCIxB),Workshop Organizer, "HCIxB and Aspirations", 2024
 
 
 
